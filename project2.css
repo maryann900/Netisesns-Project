@@ -1,0 +1,46 @@
+/*  HEADER SECTION */
+/*.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* HEADER NAVIGATION DIV */
+/*nav {
+    display: flex;
+    align-items: center;
+}
+/* HEADER NAVIGATION */
+/* nav a {
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+    
+}*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+nav {
+    display: flex;
+    gap: 40px;
+}
+nav a {
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    
+}
+button {
+    background-color: green;
+    color: white;
+    border: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+.sectionA {
+    text-align: center;
+    background-color: rgb(7, 58, 7);
+    border: 5000px;
+    
+}
